@@ -13,3 +13,5 @@
 * Graphql
 * Typescript express
 * Sequelize
+* Algorithms
+* Nestjs
